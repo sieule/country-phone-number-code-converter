@@ -4,7 +4,7 @@ A simple, interactive web tool that identifies a country based on its internatio
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.xn--msiu-goa8b.vn/github/country-phone-number-code-converter](https://www.xn--msiu-goa8b.vn/github/country-phone-number-code-converter)
+Check out the live demo: [https://www.sieu.io.vn/github/country-phone-number-code-converter](https://www.sieu.io.vn/github/country-phone-number-code-converter)
 
 ## ✨ Features
 
